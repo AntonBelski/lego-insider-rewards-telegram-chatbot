@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-01T00:01:13.978968+00:00",
+  "last_checked_at": "2026-12-10T15:15:40.938557+00:00",
   "last_update_id": 731644034,
   "chat_ids": [
     "196462642",
@@ -1710,6 +1710,19 @@
       "url": "https://www.lego.com/en-pl/reward/christmas-colouring-sheets-vjqfxvuvt2",
       "first_seen_at": "2026-11-24T13:15:39.146019+00:00",
       "updated_at": "2026-11-30T00:01:15.301566+00:00"
+    },
+    "y39s2ouew2": {
+      "reward_id": "y39s2ouew2",
+      "title": "LEGO® Builder Holiday Build Together Pack",
+      "point_value": 0,
+      "lifecycle": "AVAILABLE",
+      "in_stock": true,
+      "quantity": null,
+      "start_date": "2026-12-09T00:00:38+00:00",
+      "end_date": "2027-01-31T23:59:59+00:00",
+      "url": "https://www.lego.com/en-pl/reward/lego-builder-holiday-build-together-pack-y39s2ouew2",
+      "first_seen_at": "2026-12-10T15:15:40.938557+00:00",
+      "updated_at": "2026-12-10T15:15:40.938557+00:00"
     }
   }
 }
