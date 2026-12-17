@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-17T22:01:04.108401+00:00",
+  "last_checked_at": "2026-12-17T23:01:01.851942+00:00",
   "last_update_id": 731644034,
   "chat_ids": [
     "196462642",
@@ -355,14 +355,15 @@
       "reward_id": "7loscs30yq",
       "title": "LEGO® Star Wars™ SMART Play™ Sticker Set",
       "point_value": 250,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": 100,
       "start_date": "2026-06-04T12:43:52+00:00",
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/5010879-lego-star-wars-smart-play-sticker-set-7loscs30yq",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "mkwwrjos3u": {
       "reward_id": "mkwwrjos3u",
@@ -394,14 +395,15 @@
       "reward_id": "1xusortszr",
       "title": "The Mandalorian's N-1 Starfighter™ Poster by Joe Hogan",
       "point_value": 1800,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": 85,
       "start_date": "2026-04-30T23:00:00+00:00",
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/the-mandalorians-n1-starfighter-poster-by-joe-hogan-1xusortszr",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "nrquq5kumy": {
       "reward_id": "nrquq5kumy",
@@ -447,14 +449,15 @@
       "reward_id": "sqn7gac5f8",
       "title": "30 years of LEGO® Games – Digital Pack",
       "point_value": 20,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-03-31T10:51:16+00:00",
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/30-years-of-lego-games-digital-pack-sqn7gac5f8",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "tt8sesj24b": {
       "reward_id": "tt8sesj24b",
@@ -656,14 +659,15 @@
       "reward_id": "1bwp8o0nl5",
       "title": "LEGO® Batman™ Rogues Gallery Posters",
       "point_value": 900,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": 100,
       "start_date": "2025-09-08T22:00:00+00:00",
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-batman-rogues-gallery-posters-1bwp8o0nl5",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "zymqbvc8uz": {
       "reward_id": "zymqbvc8uz",
@@ -696,14 +700,15 @@
       "reward_id": "byvbs1c1qj",
       "title": "LEGO® Ideas Jaws 50th Anniversary Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-08-01T12:57:02+00:00",
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-ideas-jaws-50th-anniversary-digital-download-byvbs1c1qj",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "cfmjmyy92t": {
       "reward_id": "cfmjmyy92t",
@@ -748,14 +753,15 @@
       "reward_id": "lr5yt2dcxh",
       "title": "LEGO® DUPLO® Building Guide – Bluey Long Dog",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-07-28T14:47:51+00:00",
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/found-the-long-dog-now-its-your-turn-to-build-one-lr5yt2dcxh",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "2muiwaj56e": {
       "reward_id": "2muiwaj56e",
@@ -1802,7 +1808,7 @@
       "reward_id": "6vi5xh66bh",
       "title": "Christmas Bauble",
       "point_value": 500,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
       "active": true,
       "quantity": 100,
@@ -1810,7 +1816,7 @@
       "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/holiday-tin-ornament-6vi5xh66bh",
       "first_seen_at": "2026-12-17T03:30:19.424395+00:00",
-      "updated_at": "2026-12-17T03:30:19.424395+00:00"
+      "updated_at": "2026-12-17T23:01:01.851942+00:00"
     },
     "0a96e5yugt": {
       "reward_id": "0a96e5yugt",
