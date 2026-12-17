@@ -153,6 +153,115 @@ class TestLegoInsidersBot(unittest.TestCase):
         self.assertIn("Exclusive collectible poster.", msg)
         self.assertIn("https://www.lego.com/en-pl/reward/lego-ideas-godzilla-poster-mbtb2fmtjz", msg)
 
+        custom_msg = format_reward_notification(
+            ev,
+            tz=self.tz,
+            now=self.now,
+            header_override="🧱 <b>CURRENT #1 NEWEST LEGO® INSIDERS REWARD</b>",
+        )
+        self.assertTrue(
+            custom_msg.startswith("🧱 <b>CURRENT #1 NEWEST LEGO® INSIDERS REWARD</b>")
+        )
+
+    def test_unseen_oos_and_ended_suppress_spam_and_restock_alerts(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            state_path = Path(tmpdir) / "state.json"
+            store = StateStore(state_path)
+
+            seed_item = RewardItem(
+                reward_id="seed1",
+                title="Seed Item",
+                point_value=100,
+                start_date=self.now - timedelta(days=5),
+                quantity=10,
+            )
+            store.process_rewards([seed_item], now=self.now, full_catalog=True)
+
+            # Unseen OOS, unseen ENDED, and unseen STARTING_SOON with qty=0
+            later = self.now + timedelta(hours=1)
+            unseen_oos = RewardItem(
+                reward_id="oos1",
+                title="Old Out Of Stock Set",
+                point_value=500,
+                start_date=later - timedelta(days=100),
+                quantity=0,
+            )
+            unseen_ended = RewardItem(
+                reward_id="ended1",
+                title="Expired Ticket",
+                point_value=2000,
+                start_date=later - timedelta(days=100),
+                end_date=later - timedelta(days=1),
+                quantity=100,
+            )
+            unseen_upcoming = RewardItem(
+                reward_id="soon0",
+                title="Upcoming Zero Qty Reward",
+                point_value=1200,
+                start_date=later + timedelta(days=3),
+                quantity=0,
+            )
+
+            events, _ = store.process_rewards(
+                [seed_item, unseen_oos, unseen_ended, unseen_upcoming],
+                now=later,
+                full_catalog=True,
+            )
+            self.assertEqual([e.reward.reward_id for e in events], ["soon0"])
+            self.assertEqual(events[0].event_type, RewardEventType.NEW_REWARD)
+            self.assertIn("oos1", store.rewards)
+            self.assertIn("ended1", store.rewards)
+
+            # Now oos1 restocks -> should trigger BACK_IN_STOCK
+            later2 = later + timedelta(hours=1)
+            unseen_oos.quantity = 10
+            events, _ = store.process_rewards(
+                [seed_item, unseen_oos, unseen_ended, unseen_upcoming],
+                now=later2,
+                full_catalog=True,
+            )
+            self.assertEqual(len(events), 1)
+            self.assertEqual(events[0].reward.reward_id, "oos1")
+            self.assertEqual(events[0].event_type, RewardEventType.BACK_IN_STOCK)
+
+    def test_full_catalog_inactive_and_relisted_back_in_stock(self) -> None:
+        with tempfile.TemporaryDirectory() as tmpdir:
+            state_path = Path(tmpdir) / "state.json"
+            store = StateStore(state_path)
+
+            item_a = RewardItem(
+                reward_id="a1",
+                title="Seasonal Bauble",
+                point_value=500,
+                start_date=self.now - timedelta(days=30),
+                quantity=100,
+            )
+            item_b = RewardItem(
+                reward_id="b1",
+                title="Poster",
+                point_value=300,
+                start_date=self.now - timedelta(days=10),
+                quantity=100,
+            )
+            store.process_rewards([item_a, item_b], now=self.now, full_catalog=True)
+            self.assertTrue(store.rewards["a1"]["active"])
+
+            # item_a disappears from live full catalog
+            t2 = self.now + timedelta(hours=1)
+            events, _ = store.process_rewards([item_b], now=t2, full_catalog=True)
+            self.assertEqual(events, [])
+            self.assertFalse(store.rewards["a1"]["active"])
+
+            # item_a reappears in stock later -> BACK_IN_STOCK
+            t3 = self.now + timedelta(hours=2)
+            events, _ = store.process_rewards(
+                [item_b, item_a], now=t3, full_catalog=True
+            )
+            self.assertEqual(len(events), 1)
+            self.assertEqual(events[0].reward.reward_id, "a1")
+            self.assertEqual(events[0].event_type, RewardEventType.BACK_IN_STOCK)
+            self.assertTrue(store.rewards["a1"]["active"])
+
 
 if __name__ == "__main__":
     unittest.main()

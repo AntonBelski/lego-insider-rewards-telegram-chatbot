@@ -92,7 +92,7 @@ async def main_async(args: argparse.Namespace) -> int:
     if args.once:
         await bot.register_commands()
         await bot.process_pending_updates(timeout=1)
-        await bot.run_check()
+        await bot.run_check(notify_latest=args.notify_latest)
         return 0
 
     await bot.run_forever()
@@ -112,6 +112,11 @@ def parse_args() -> argparse.Namespace:
         "--once",
         action="store_true",
         help="Run a single check and send any pending Telegram notifications, then exit.",
+    )
+    parser.add_argument(
+        "--notify-latest",
+        action="store_true",
+        help="Also send the current latest rewards summary and #1 reward card to Telegram (used with --once).",
     )
     parser.add_argument(
         "--count",

@@ -167,21 +167,21 @@ class LegoInsidersMonitorBot:
         return str(chat_id) == str(self.config.telegram_chat_id)
 
     async def run_check(
-        self, notify_Targets: list[str] | None = None
+        self,
+        notify_Targets: list[str] | None = None,
+        notify_latest: bool = False,
     ) -> list[RewardNotificationEvent]:
         async with self._check_lock:
             now = datetime.now(timezone.utc)
             if not self.store.initialized:
                 logger.info("Performing initial full catalog sync from LEGO (%s)...", self.config.lego_locale)
-                items = await asyncio.to_thread(self.lego.fetch_all_rewards)
             else:
-                logger.info("Checking newest LEGO Insiders rewards (%s)...", self.config.lego_locale)
-                page_items, _ = await asyncio.to_thread(
-                    self.lego.fetch_rewards_page, 1, 24, "newest"
-                )
-                items = page_items
+                logger.info("Checking all LEGO Insiders rewards (%s, sorted by newest)...", self.config.lego_locale)
+            items = await asyncio.to_thread(self.lego.fetch_all_rewards, 20, "newest")
 
-            events, was_first_seed = self.store.process_rewards(items, now=now)
+            events, was_first_seed = self.store.process_rewards(
+                items, now=now, full_catalog=bool(items)
+            )
 
             # On first run, if notify_on_first_run is enabled and there are chat_ids,
             # send a welcome summary + the #1 newest reward card so the user sees it working immediately.
@@ -216,6 +216,7 @@ class LegoInsidersMonitorBot:
                         logger.error("Failed to send initial notification to %s: %s", cid, exc)
 
             # Send notifications for all detected events
+            notified_ids = {event.reward.reward_id for event in events}
             for event in events:
                 event.reward = await asyncio.to_thread(
                     self.lego.enrich_with_details, event.reward
@@ -235,6 +236,42 @@ class LegoInsidersMonitorBot:
                             )
                         except Exception as exc:
                             logger.error("Failed sending notification to %s: %s", cid, exc)
+
+            if notify_latest and not was_first_seed and items and target_chats and self.tg:
+                summary_msg = format_reward_list_message(
+                    f"🧱 Latest LEGO® Insiders Rewards ({self.config.lego_locale}) — {len(items)} total tracked",
+                    items,
+                    tz=self.config.tz,
+                    now=now,
+                    limit=6,
+                )
+                for cid in target_chats:
+                    try:
+                        await self.tg.send_message(cid, summary_msg, disable_preview=True)
+                    except Exception as exc:
+                        logger.error("Failed sending latest summary to %s: %s", cid, exc)
+
+                if items[0].reward_id not in notified_ids:
+                    newest = await asyncio.to_thread(
+                        self.lego.enrich_with_details, items[0]
+                    )
+                    card_event = RewardNotificationEvent(
+                        event_type=RewardEventType.NEW_REWARD,
+                        reward=newest,
+                    )
+                    card_text = format_reward_notification(
+                        card_event,
+                        tz=self.config.tz,
+                        now=now,
+                        header_override="🧱 <b>CURRENT #1 NEWEST LEGO® INSIDERS REWARD</b>",
+                    )
+                    for cid in target_chats:
+                        try:
+                            await self.tg.send_photo_or_message(
+                                cid, card_text, photo_url=newest.image_url
+                            )
+                        except Exception as exc:
+                            logger.error("Failed sending #1 newest card to %s: %s", cid, exc)
 
             return events
 

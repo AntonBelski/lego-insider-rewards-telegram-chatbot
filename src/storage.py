@@ -90,6 +90,7 @@ class StateStore:
             "point_value": item.point_value,
             "lifecycle": stage,
             "in_stock": item.in_stock,
+            "active": True,
             "quantity": item.quantity,
             "start_date": item.start_date.isoformat() if item.start_date else None,
             "end_date": item.end_date.isoformat() if item.end_date else None,
@@ -113,10 +114,15 @@ class StateStore:
             "end_date",
             "url",
         )
-        return any(old_entry.get(k) != new_entry.get(k) for k in keys)
+        if any(old_entry.get(k) != new_entry.get(k) for k in keys):
+            return True
+        return old_entry.get("active", True) != new_entry.get("active", True)
 
     def process_rewards(
-        self, items: list[RewardItem], now: datetime | None = None
+        self,
+        items: list[RewardItem],
+        now: datetime | None = None,
+        full_catalog: bool = False,
     ) -> tuple[list[RewardNotificationEvent], bool]:
         """
         Compares fetched rewards against stored state and returns events.
@@ -135,7 +141,14 @@ class StateStore:
             prev = self.rewards.get(item.reward_id)
 
             if prev is None:
-                if not was_first_seed:
+                if not was_first_seed and (
+                    current_stage == RewardLifecycle.STARTING_SOON
+                    or (
+                        current_stage
+                        in (RewardLifecycle.AVAILABLE, RewardLifecycle.ENDING_SOON)
+                        and current_in_stock
+                    )
+                ):
                     events.append(
                         RewardNotificationEvent(
                             event_type=RewardEventType.NEW_REWARD,
@@ -145,6 +158,7 @@ class StateStore:
             else:
                 prev_stage = prev.get("lifecycle")
                 prev_in_stock = prev.get("in_stock", True)
+                prev_active = prev.get("active", True)
 
                 # Transition from STARTING_SOON -> AVAILABLE / ENDING_SOON
                 if (
@@ -160,9 +174,9 @@ class StateStore:
                             previous_lifecycle=prev_stage,
                         )
                     )
-                # Transition from Out of Stock -> Back in Stock
+                # Transition from Out of Stock or Inactive -> Back in Stock
                 elif (
-                    prev_in_stock is False
+                    (prev_in_stock is False or prev_active is False)
                     and current_in_stock is True
                     and current_stage
                     in (RewardLifecycle.AVAILABLE, RewardLifecycle.ENDING_SOON)
@@ -179,6 +193,14 @@ class StateStore:
             if self._has_meaningful_change(prev, new_entry):
                 self.rewards[item.reward_id] = new_entry
                 state_changed = True
+
+        if full_catalog and items:
+            live_ids = {item.reward_id for item in items}
+            for rid, entry in self.rewards.items():
+                if rid not in live_ids and entry.get("active", True) is True:
+                    entry["active"] = False
+                    entry["updated_at"] = now.isoformat()
+                    state_changed = True
 
         self.initialized = True
         if state_changed:

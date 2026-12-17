@@ -28,12 +28,15 @@ def format_reward_notification(
     event: RewardNotificationEvent,
     tz: ZoneInfo,
     now: datetime | None = None,
+    header_override: str | None = None,
 ) -> str:
     now = now or datetime.now(timezone.utc)
     r = event.reward
     stage = r.lifecycle(now)
 
-    if event.event_type == RewardEventType.NEW_REWARD:
+    if header_override:
+        header = header_override
+    elif event.event_type == RewardEventType.NEW_REWARD:
         if stage == RewardLifecycle.STARTING_SOON:
             header = "🆕⏳ <b>NEW UPCOMING LEGO® INSIDERS REWARD</b>"
         else:

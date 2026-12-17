@@ -387,7 +387,7 @@ class LegoRewardsClient:
         return items, pagination
 
     def fetch_all_rewards(
-        self, max_pages: int = 10, sort: str = "newest"
+        self, max_pages: int = 20, sort: str = "newest"
     ) -> list[RewardItem]:
         all_items: list[RewardItem] = []
         seen_ids: set[str] = set()
