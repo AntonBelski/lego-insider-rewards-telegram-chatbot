@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-17T23:01:01.851942+00:00",
+  "last_checked_at": "2026-12-18T00:01:03.219359+00:00",
   "last_update_id": 731644034,
   "chat_ids": [
     "196462642",
@@ -236,14 +236,15 @@
       "reward_id": "tqeun5wyvq",
       "title": "LEGO® Icons SpongeBob SquarePants Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-08-21T09:24:28+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-icons-spongebob-squarepants-digital-download-tqeun5wyvq",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "jhckb228yr": {
       "reward_id": "jhckb228yr",
@@ -329,14 +330,15 @@
       "reward_id": "5pfvjm9kz9",
       "title": "LEGO® Minecraft® Chicken Jockey Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-06-24T15:21:51+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-minecraft-chicken-jockey-digital-download-5pfvjm9kz9",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "nf0iodznj8": {
       "reward_id": "nf0iodznj8",
@@ -382,14 +384,15 @@
       "reward_id": "deokqq3jrd",
       "title": "FIFA World Cup™ Official Trophy Digital Download",
       "point_value": 20,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-04-30T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/fifa-world-cup-official-trophy-digital-download-deokqq3jrd",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "1xusortszr": {
       "reward_id": "1xusortszr",
@@ -463,40 +466,43 @@
       "reward_id": "tt8sesj24b",
       "title": "LEGO® Technic BMW M4 GT3 EVO Race Car Collectible Poster",
       "point_value": 20,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-03-05T00:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-technic-bmw-m4-gt3-evo-race-car-collectible-poster-tt8sesj24b",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "2pgsrfyb07": {
       "reward_id": "2pgsrfyb07",
       "title": "LEGO® City Jet vs. Car Collectible Poster",
       "point_value": 20,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-03-05T00:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-city-jet-vs-car-collectible-poster-2pgsrfyb07",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "dulrkc3gff": {
       "reward_id": "dulrkc3gff",
       "title": "LEGO® Speed Champions Ferrari SF90 XX Stradale Sports Car Collectible Poster",
       "point_value": 20,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-03-05T00:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-speed-champions-ferrari-sf90-xx-stradale-sports-car-collectible-poster-dulrkc3gff",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "l00h3sbz4y": {
       "reward_id": "l00h3sbz4y",
@@ -580,14 +586,15 @@
       "reward_id": "kwamzckpnf",
       "title": "NINJAGO® 15th Anniversary Special Edition Wallpapers",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2026-01-16T09:38:05+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/ninjago-15th-anniversary-special-edition-wallpapers-kwamzckpnf",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "nr38tqpncl": {
       "reward_id": "nr38tqpncl",
@@ -767,14 +774,15 @@
       "reward_id": "2muiwaj56e",
       "title": "Nike x LEGO® Wallpaper 1",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-06-30T22:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/nike-x-lego-wallpaper-1-2muiwaj56e",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "6vz6g0ep4f": {
       "reward_id": "6vz6g0ep4f",
@@ -806,27 +814,29 @@
       "reward_id": "urx65ym9sr",
       "title": "LEGO® Icons The Simpsons™: Krusty Burger Digital Poster Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-05-30T16:01:06+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-icons-the-simpsons-krusty-burger-digital-poster-download-urx65ym9sr",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "t86ylux4vy": {
       "reward_id": "t86ylux4vy",
       "title": "LEGO® ONE PIECE Wallpaper Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-05-23T14:52:24+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-one-piece-wallpaper-digital-download-t86ylux4vy",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "sof22rc69z": {
       "reward_id": "sof22rc69z",
@@ -949,118 +959,127 @@
       "reward_id": "b939u8zvf4",
       "title": "A space-age screensaver",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/a-spaceage-screensaver-b939u8zvf4",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "jjq84v3qyn": {
       "reward_id": "jjq84v3qyn",
       "title": "A medieval screensaver",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/a-medieval-screensaver-jjq84v3qyn",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "18pgqsv36k": {
       "reward_id": "18pgqsv36k",
       "title": "A swashbuckling screensaver",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/a-swashbuckling-screensaver-18pgqsv36k",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "4slnuy3rth": {
       "reward_id": "4slnuy3rth",
       "title": "A LEGO® minifigure screensaver",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/a-lego-minifigure-screensaver-4slnuy3rth",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "by21fx1oay": {
       "reward_id": "by21fx1oay",
       "title": "LEGO® Ideas River Steamboat Backdrop Poster Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T17:45:34+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-ideas-river-steamboat-backdrop-poster-digital-download-by21fx1oay",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "a7i3c562b5": {
       "reward_id": "a7i3c562b5",
       "title": "LEGO® Icons The Endurance Backdrop Poster Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T17:02:09+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-icons-the-endurance-backdrop-poster-digital-download-a7i3c562b5",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "2qtwxhgm4w": {
       "reward_id": "2qtwxhgm4w",
       "title": "Pirates Backdrop Poster Digital Download",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-04-10T16:59:34+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/pirates-backdrop-poster-digital-download-2qtwxhgm4w",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "az7uq25eq7": {
       "reward_id": "az7uq25eq7",
       "title": "LEGO® Botanicals Screensavers",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-03-30T00:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-botanicals-screensavers-az7uq25eq7",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "7ibvwqh2l8": {
       "reward_id": "7ibvwqh2l8",
       "title": "The Lord of the Rings™ Digital Downloads",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2025-03-28T10:13:08+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/the-lord-of-the-rings-digital-downloads-7ibvwqh2l8",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "wl5iju32wq": {
       "reward_id": "wl5iju32wq",
@@ -1118,27 +1137,29 @@
       "reward_id": "7f3td2w94v",
       "title": "Smartphone art: Breath of the Wild",
       "point_value": 50,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2024-11-11T12:52:38+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/breath-of-the-wild-digital-download-7f3td2w94v",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "n9e0altbfi": {
       "reward_id": "n9e0altbfi",
       "title": "Smartphone art: Ocarina of Time",
       "point_value": 50,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2024-11-11T11:54:56+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/ocarina-of-time-digital-download-n9e0altbfi",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "hu578n5okc": {
       "reward_id": "hu578n5okc",
@@ -1249,40 +1270,43 @@
       "reward_id": "06e1cauy0k",
       "title": "Stitch Party Pack",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2024-06-25T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/stitch-party-pack-emea-e-06e1cauy0k",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "9754ca4eh9": {
       "reward_id": "9754ca4eh9",
       "title": "LEGO® DUPLO® Party Pack",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2024-06-15T06:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-duplo-party-pack-9754ca4eh9",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "e7e1calxsg": {
       "reward_id": "e7e1calxsg",
       "title": "LEGO® Classic Party Pack",
       "point_value": 0,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": null,
       "start_date": "2024-06-13T23:00:00+00:00",
       "end_date": "2026-12-31T23:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-classic-party-pack-emea-e-e7e1calxsg",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-18T00:01:03.219359+00:00"
     },
     "0307e2typp": {
       "reward_id": "0307e2typp",
