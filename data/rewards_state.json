@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-18T00:01:03.219359+00:00",
+  "last_checked_at": "2026-12-23T11:45:39.632745+00:00",
   "last_update_id": 731644034,
   "chat_ids": [
     "196462642",
@@ -1525,16 +1525,16 @@
     "64f7d5jz3y": {
       "reward_id": "64f7d5jz3y",
       "title": "LEGO® City Wrapping Paper",
-      "point_value": 200,
-      "lifecycle": "ENDED",
+      "point_value": 500,
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
+      "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "2026-11-30T22:59:59+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/lego-city-wrapping-paper-64f7d5jz3y",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-17T03:30:19.424395+00:00",
-      "active": false
+      "updated_at": "2026-12-23T11:45:39.632745+00:00"
     },
     "1c7be5wocq": {
       "reward_id": "1c7be5wocq",
