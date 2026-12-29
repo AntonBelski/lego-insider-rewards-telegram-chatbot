@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-29T10:45:42.726483+00:00",
+  "last_checked_at": "2026-12-29T11:01:02.726648+00:00",
   "last_update_id": 731644037,
   "chat_ids": [
     "196462642",
@@ -1500,15 +1500,15 @@
       "reward_id": "5tf9cqmtnt",
       "title": "Game Controller Bag Charm",
       "point_value": 600,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/game-controller-bag-charm-5tf9cqmtnt",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T13:45:37.043855+00:00"
+      "updated_at": "2026-12-29T11:01:02.726648+00:00"
     },
     "amaqvuytp2": {
       "reward_id": "amaqvuytp2",
@@ -1583,15 +1583,15 @@
       "reward_id": "48b1e5o2yn",
       "title": "Botanical Collection Art Print – Bouquet",
       "point_value": 650,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/botanical-collection-art-print-bouquet-48b1e5o2yn",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T13:30:52.146757+00:00"
+      "updated_at": "2026-12-29T11:01:02.726648+00:00"
     },
     "x1b09q8nui": {
       "reward_id": "x1b09q8nui",
@@ -1639,15 +1639,15 @@
       "reward_id": "bp0iuf9aou",
       "title": "Play & Display Backdrops",
       "point_value": 500,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/play-display-backdrops-bp0iuf9aou",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T14:01:04.673349+00:00"
+      "updated_at": "2026-12-29T11:01:02.726648+00:00"
     },
     "6924e5xphg": {
       "reward_id": "6924e5xphg",
@@ -1695,15 +1695,15 @@
       "reward_id": "xwoqudmfih",
       "title": "LEGO® Italian Riviera Notebook",
       "point_value": 1750,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/lego-italian-riviera-notebook-xwoqudmfih",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T14:01:04.673349+00:00"
+      "updated_at": "2026-12-29T11:01:02.726648+00:00"
     },
     "ac7be5rnn2": {
       "reward_id": "ac7be5rnn2",
