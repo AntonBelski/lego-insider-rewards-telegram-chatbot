@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-23T14:30:54.299849+00:00",
+  "last_checked_at": "2026-12-29T10:30:52.047593+00:00",
   "last_update_id": 731644037,
   "chat_ids": [
     "196462642",
@@ -1611,15 +1611,15 @@
       "reward_id": "aii0ucg8qn",
       "title": "Star Wars™ Pencil Case and stickers",
       "point_value": 1000,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "2026-11-30T22:59:59+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/istar-warsi-pencil-case-and-stickers-aii0ucg8qn",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T14:30:54.299849+00:00"
+      "updated_at": "2026-12-29T10:30:52.047593+00:00"
     },
     "fdede5vplj": {
       "reward_id": "fdede5vplj",
