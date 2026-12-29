@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-29T10:30:52.047593+00:00",
+  "last_checked_at": "2026-12-29T10:45:42.726483+00:00",
   "last_update_id": 731644037,
   "chat_ids": [
     "196462642",
@@ -1486,15 +1486,15 @@
       "reward_id": "b6u4dh5iz4",
       "title": "Treasure Chest",
       "point_value": 2400,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/treasure-chest-b6u4dh5iz4",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T13:45:37.043855+00:00"
+      "updated_at": "2026-12-29T10:45:42.726483+00:00"
     },
     "5tf9cqmtnt": {
       "reward_id": "5tf9cqmtnt",
@@ -1653,15 +1653,15 @@
       "reward_id": "6924e5xphg",
       "title": "Botanical Collection Art Print – Blueprint",
       "point_value": 650,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/botanical-collection-art-print-blueprint-6924e5xphg",
       "first_seen_at": "2026-11-17T04:04:50.666963+00:00",
-      "updated_at": "2026-12-23T14:15:40.703678+00:00"
+      "updated_at": "2026-12-29T10:45:42.726483+00:00"
     },
     "38b1e5pemp": {
       "reward_id": "38b1e5pemp",
@@ -1751,15 +1751,15 @@
       "reward_id": "1b09e5i8aa",
       "title": "Botanical Collection Art Print – Wildflower Bouquet",
       "point_value": 650,
-      "lifecycle": "ENDED",
+      "lifecycle": "AVAILABLE",
       "in_stock": true,
       "active": true,
       "quantity": 100,
       "start_date": "2026-11-20T23:00:00+00:00",
-      "end_date": "1970-01-01T00:00:00+00:00",
+      "end_date": null,
       "url": "https://www.lego.com/en-pl/reward/botanical-collection-art-print-wildflower-bouquet-1b09e5i8aa",
       "first_seen_at": "2026-11-17T13:24:47.467052+00:00",
-      "updated_at": "2026-12-23T14:30:54.299849+00:00"
+      "updated_at": "2026-12-29T10:45:42.726483+00:00"
     },
     "vjqfxvuvt2": {
       "reward_id": "vjqfxvuvt2",
