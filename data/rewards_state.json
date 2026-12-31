@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-29T11:01:02.726648+00:00",
+  "last_checked_at": "2026-12-31T11:45:45.152396+00:00",
   "last_update_id": 731644044,
   "chat_ids": [
     "196462642",
@@ -1392,14 +1392,15 @@
       "reward_id": "2757acc2uj",
       "title": "1 LEGOLAND® Park Ticket - Any Location in North America!",
       "point_value": 4000,
-      "lifecycle": "AVAILABLE",
+      "lifecycle": "ENDING_SOON",
       "in_stock": true,
+      "active": true,
       "quantity": 100,
       "start_date": "2020-11-28T11:00:00+00:00",
-      "end_date": null,
+      "end_date": "2026-12-31T22:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/1-legoland-park-ticket-any-location-in-north-america-2757acc2uj",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-11-16T21:20:52.660493+00:00"
+      "updated_at": "2026-12-31T11:45:45.152396+00:00"
     },
     "1757ac1xig": {
       "reward_id": "1757ac1xig",
