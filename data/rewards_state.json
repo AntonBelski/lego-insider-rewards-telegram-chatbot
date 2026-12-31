@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2026-12-31T11:45:45.152396+00:00",
+  "last_checked_at": "2026-12-31T22:01:05.782861+00:00",
   "last_update_id": 731644044,
   "chat_ids": [
     "196462642",
@@ -304,7 +304,7 @@
       "reward_id": "3cqcw23thu",
       "title": "The Razor Crest™ Mini-Build",
       "point_value": 500,
-      "lifecycle": "ENDING_SOON",
+      "lifecycle": "ENDED",
       "in_stock": true,
       "active": true,
       "quantity": 100,
@@ -312,7 +312,7 @@
       "end_date": "2026-12-31T21:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/the-irazor-cresti-minibuild-3cqcw23thu",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-12-17T22:01:04.108401+00:00"
+      "updated_at": "2026-12-31T22:01:05.782861+00:00"
     },
     "k2yw5g15wc": {
       "reward_id": "k2yw5g15wc",
@@ -682,7 +682,7 @@
       "reward_id": "zymqbvc8uz",
       "title": "LEGO® Harry Potter™ Family Calendar",
       "point_value": 1125,
-      "lifecycle": "ENDING_SOON",
+      "lifecycle": "ENDED",
       "in_stock": true,
       "active": true,
       "quantity": 100,
@@ -690,7 +690,7 @@
       "end_date": "2026-12-31T21:59:59+00:00",
       "url": "https://www.lego.com/en-pl/reward/lego-harry-potter-family-calendar-zymqbvc8uz",
       "first_seen_at": "2026-11-16T21:20:52.660493+00:00",
-      "updated_at": "2026-12-17T22:01:04.108401+00:00"
+      "updated_at": "2026-12-31T22:01:05.782861+00:00"
     },
     "n3g34zrb6m": {
       "reward_id": "n3g34zrb6m",
