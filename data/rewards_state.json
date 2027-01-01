@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_checked_at": "2027-01-01T00:01:12.149771+00:00",
+  "last_checked_at": "2027-01-01T06:01:03.366091+00:00",
   "last_update_id": 731644044,
   "chat_ids": [
     "196462642",
@@ -1872,6 +1872,20 @@
       "url": "https://www.lego.com/en-pl/reward/racing-car-2924e54gcl",
       "first_seen_at": "2026-12-17T03:30:19.424395+00:00",
       "updated_at": "2026-12-17T03:30:19.424395+00:00"
+    },
+    "lhgnm05rb8": {
+      "reward_id": "lhgnm05rb8",
+      "title": "LEGO® Modular Buildings 20th Anniversary Poster Collection",
+      "point_value": 1200,
+      "lifecycle": "AVAILABLE",
+      "in_stock": true,
+      "active": true,
+      "quantity": 100,
+      "start_date": "2027-01-01T06:00:00+00:00",
+      "end_date": null,
+      "url": "https://www.lego.com/en-pl/reward/lego-modular-buildings-20th-anniversary-poster-collection-lhgnm05rb8",
+      "first_seen_at": "2027-01-01T06:01:03.366091+00:00",
+      "updated_at": "2027-01-01T06:01:03.366091+00:00"
     }
   }
 }
